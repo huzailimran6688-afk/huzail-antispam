@@ -1,0 +1,35 @@
+// Lesson file. Run it with:
+//   node huzail/cli.js test huzail/examples/lesson.huzail
+
+// How many bits differ between two fingerprints?
+export fn distance(a: u64, b: u64) -> i32 {
+  return i32(popcount(a ^ b))
+}
+
+// How many library entries are close to the target?
+export fn count_close(target: u64, library: u64[], limit: i32) -> i32 {
+  var count = 0
+  for i in 0..len(library) {
+    if distance(target, library[i]) <= limit {
+      count += 1
+    }
+  }
+  return count
+}
+
+// Write answers into an array the caller owns. `mut` makes it writable.
+export fn distances(target: u64, library: u64[], out: mut i32[]) {
+  for i in 0..len(library) {
+    out[i] = distance(target, library[i])
+  }
+}
+
+test "distance counts differing bits" {
+  print("distance(12, 10) =", distance(12, 10))
+  assert distance(12, 10) == 2   // 1100 vs 1010
+}
+
+test "count_close finds near copies" {
+  var library: u64[4] = [15, 14, 0, 0xffffffffffffffff]
+  assert count_close(15, library, 1) == 2
+}

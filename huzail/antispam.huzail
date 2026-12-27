@@ -1,0 +1,8 @@
+// Everything Huzail Antispam uses, in one module.
+use "lib/match.huzail"
+use "lib/text.huzail"
+use "lib/image.huzail"
+use "lib/audio.huzail"
+use "lib/index.huzail"
+use "lib/postings.huzail"
+use "lib/landmarks.huzail"

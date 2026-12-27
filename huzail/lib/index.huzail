@@ -1,0 +1,76 @@
+// Inverted index over 64-bit fingerprints: the engine's posting-list lookup.
+// Each fingerprint is filed under its four 16-bit bands. Two fingerprints that
+// differ in at most 4*radius+3 bits share a band differing in at most radius bits.
+use "match.huzail"
+
+const BUCKETS = 262144 // 4 bands x 65536 values
+
+fn bucket(fp: u64, band: i32) -> i32 {
+  return band * 65536 + i32((fp >> u64(band * 16)) & 0xffff)
+}
+
+// start needs BUCKETS + 1 slots and ids needs 4 * len(prints).
+export fn index_build(prints: u64[], start: mut i32[], ids: mut i32[]) {
+  for i in 0..len(start) { start[i] = 0 }
+  for i in 0..len(prints) {
+    for band in 0..4 { start[bucket(prints[i], band)] += 1 }
+  }
+  for b in 1..BUCKETS { start[b] += start[b - 1] }
+  var i = len(prints) - 1
+  while i >= 0 {
+    for band in 0..4 {
+      let b = bucket(prints[i], band)
+      start[b] -= 1
+      ids[start[b]] = i
+    }
+    i -= 1
+  }
+  start[BUCKETS] = 4 * len(prints)
+}
+
+// Checks one posting list. An id already reachable through an earlier band is
+// skipped, so every match is reported exactly once.
+fn visit(key: i32, band: i32, radius: i32, target: u64, max_distance: i32,
+         prints: u64[], start: i32[], ids: i32[], hits: mut i32[], count: i32) -> i32 {
+  var total = count
+  for p in start[key]..start[key + 1] {
+    let id = ids[p]
+    let difference = prints[id] ^ target
+    if i32(popcount(difference)) > max_distance { continue }
+    var repeat = false
+    for e in 0..band {
+      if i32(popcount((difference >> u64(e * 16)) & 0xffff)) <= radius { repeat = true }
+    }
+    if repeat { continue }
+    if total < len(hits) { hits[total] = id }
+    total += 1
+  }
+  return total
+}
+
+// Ids within max_distance (0 to 15). Returns how many there are.
+export fn index_search(target: u64, max_distance: i32, prints: u64[], start: i32[], ids: i32[], hits: mut i32[]) -> i32 {
+  assert max_distance >= 0 && max_distance <= 15, "the index only guarantees distances 0 to 15"
+  let radius = max_distance / 4
+  var count = 0
+  for band in 0..4 {
+    let home = bucket(target, band)
+    // Probe every key with 0, 1, 2 or 3 flipped bits, as far as radius allows.
+    count = visit(home, band, radius, target, max_distance, prints, start, ids, hits, count)
+    if radius < 1 { continue }
+    for i in 0..16 {
+      let one = home ^ (1 << i)
+      count = visit(one, band, radius, target, max_distance, prints, start, ids, hits, count)
+      if radius < 2 { continue }
+      for j in i + 1..16 {
+        let two = one ^ (1 << j)
+        count = visit(two, band, radius, target, max_distance, prints, start, ids, hits, count)
+        if radius < 3 { continue }
+        for k in j + 1..16 {
+          count = visit(two ^ (1 << k), band, radius, target, max_distance, prints, start, ids, hits, count)
+        }
+      }
+    }
+  }
+  return count
+}

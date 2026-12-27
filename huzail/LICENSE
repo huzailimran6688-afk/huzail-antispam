@@ -1,0 +1,46 @@
+Huzail Attribution License, version 1.0
+
+Copyright (c) 2026 Huzail Imran
+
+This licence covers Huzail Antispam (the engine) and Huzail (the programming
+language, its compiler, runtime and libraries), together "the Software".
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+the Software, to use, copy, modify, merge, publish, distribute, sublicense and
+sell copies of it, and to permit others to do so, for any purpose including
+commercial use, subject to these conditions:
+
+1. Notice. The copyright notice and this licence are included in all copies or
+   substantial portions of the Software.
+
+2. Credit. Every product, service, website, application, library or published
+   project that uses the Software must show the matching credit below. This
+   applies whether the Software is distributed or only runs on a server, and
+   whether it is used unchanged or modified.
+
+     If it uses the engine (which is built on the language):
+       "Uses Huzail Antispam and the Huzail language by Huzail Imran"
+
+     If it uses only the language, including code written in Huzail and
+     compiled with its compiler:
+       "Built with the Huzail language by Huzail Imran"
+
+   The credit must appear where the people using or reading your project can
+   find it, such as an about, credits or legal page, the settings screen, the
+   documentation or the README. A project with no user interface puts it in its
+   README or documentation. Where links are possible, link it to
+   https://github.com/huzailimran6688-afk/huzail-antispam
+
+3. Names. The credit does not mean that Huzail Imran endorses your project, and
+   you may not say that it does.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Third-party parts keep their own licences and are not covered by this one: the
+fonts in public/fonts (SIL Open Font License, see public/fonts/licenses) and the
+packages listed in package.json, including ffmpeg-static (GPL-3.0-or-later).

@@ -1,0 +1,45 @@
+// Spectral peaks of an 8 kHz signal: 512-sample windows, 256-sample hop.
+use "audio.huzail"
+
+// spec needs 256 slots per window. Writes (window, bin) pairs for peaks in
+// windows first..last into out and returns how many. A peak is the loudest
+// point within 4 windows and 8 bins of itself.
+export fn peaks(pcm: i16[], hann: f64[], cos: f64[], sin: f64[], spec: mut f64[],
+                first: i32, last: i32, out: mut i32[]) -> i32 {
+  if len(pcm) < 512 { return 0 }
+  let windows = (len(pcm) - 512) / 256 + 1
+  var re: f64[512]
+  var im: f64[512]
+  for w in 0..windows {
+    for i in 0..512 {
+      re[i] = f64(pcm[w * 256 + i]) / 32768.0 * hann[i]
+      im[i] = 0.0
+    }
+    fft(re, im, cos, sin)
+    for k in 0..256 { spec[w * 256 + k] = re[k] * re[k] + im[k] * im[k] }
+  }
+
+  var count = 0
+  for w in max(0, first)..min(windows, last) {
+    for k in 4..250 {
+      let value = spec[w * 256 + k]
+      if value < 0.05 { continue }
+      var top = true
+      for v in max(0, w - 4)..min(windows, w + 5) {
+        for j in max(0, k - 8)..min(256, k + 9) {
+          if spec[v * 256 + j] > value {
+            top = false
+            break
+          }
+        }
+        if !top { break }
+      }
+      if top && count * 2 + 1 < len(out) {
+        out[count * 2] = w
+        out[count * 2 + 1] = k
+        count += 1
+      }
+    }
+  }
+  return count
+}

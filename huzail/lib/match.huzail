@@ -1,0 +1,24 @@
+// Fingerprint comparison. Mirrors the distance loops in src/matcher.js.
+
+export fn hamming(a: u64, b: u64) -> i32 {
+  return i32(popcount(a ^ b))
+}
+
+// For every query fingerprint, the distance to its closest library fingerprint.
+// 65 means the library was empty.
+export fn nearest(query: u64[], library: u64[], best: mut i32[]) {
+  for q in 0..len(query) {
+    var found = 65
+    let target = query[q]
+    for i in 0..len(library) {
+      found = min(found, hamming(target, library[i]))
+    }
+    best[q] = found
+  }
+}
+
+test "hamming counts differing bits" {
+  assert hamming(0, 0) == 0
+  assert hamming(0, 0xffffffffffffffff) == 64
+  assert hamming(0, 7) == 3
+}

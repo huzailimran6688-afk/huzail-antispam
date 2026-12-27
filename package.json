@@ -1,0 +1,65 @@
+{
+  "name": "huzail-antispam",
+  "version": "0.1.0",
+  "description": "Installable content fingerprinting engine that registers or rejects uploads across video, audio, documents, images, and binary files.",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "bin": {
+    "huzail-antispam": "bin/huzail-antispam.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "huzail",
+    "public",
+    "scripts",
+    "bench",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "NOTICE",
+    "AGENTS.md",
+    "HUZAIL.md",
+    "docs/screenshots",
+    "docs/accuracy.svg"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node bin/huzail-antispam.js serve",
+    "test": "node --test test/*.test.js",
+    "tools:ytdlp": "node scripts/get-ytdlp.mjs",
+    "fixtures": "node scripts/make-fixtures.mjs",
+    "demo:youtube": "node scripts/fetch-youtube.mjs",
+    "demo:e2e": "node scripts/e2e-demo.mjs",
+    "ui:check": "node scripts/ui-check.mjs",
+    "stress": "node --expose-gc scripts/stress-test.mjs",
+    "bench:corpus": "node bench/corpus.mjs",
+    "bench": "node bench/accuracy.mjs"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "ffmpeg-static": "^5.3.0",
+    "mammoth": "^1.13.1",
+    "pdfjs-dist": "^6.5.438",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@fontsource-variable/fraunces": "^6.0.0",
+    "@fontsource-variable/instrument-sans": "^6.0.0",
+    "@fontsource/ibm-plex-mono": "^6.0.0",
+    "docx": "^9.21.0",
+    "pdfkit": "^0.21.0",
+    "playwright-core": "^1.66.1"
+  },
+  "author": "Huzail Imran",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/huzailimran6688-afk/huzail-antispam.git"
+  },
+  "homepage": "https://github.com/huzailimran6688-afk/huzail-antispam#readme"
+}

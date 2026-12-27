@@ -1,0 +1,335 @@
+/* Engine reference: runtime, rules, binary layout, API and commands. */
+
+.engine-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  gap: 22px;
+  align-items: start;
+  margin-bottom: 22px;
+}
+
+.engine-grid-even {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.runtime-body,
+.rules-body,
+.format-body,
+.endpoint-body,
+.commands-body {
+  padding: 16px 24px 24px;
+}
+
+.tool-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.tool-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 0;
+}
+
+.tool-row + .tool-row {
+  border-top: 1px solid var(--line);
+}
+
+.tool-row div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.tool-row strong {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.tool-row span:not(.tag) {
+  color: var(--ink-faint);
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+
+.index-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 18px;
+  margin-top: 14px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.index-facts dt {
+  color: var(--ink-faint);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.index-facts dd {
+  margin-top: 2px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.rules-note {
+  margin-top: 12px;
+  color: var(--ink-soft);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.rule-list {
+  display: flex;
+  flex-direction: column;
+  margin-top: 14px;
+}
+
+.rule-row {
+  display: grid;
+  grid-template-columns: 94px minmax(0, 1fr);
+  gap: 16px;
+  padding: 11px 0;
+}
+
+.rule-row + .rule-row {
+  border-top: 1px solid var(--line);
+}
+
+.rule-row dt {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.rule-row dd {
+  color: var(--ink-soft);
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.format-panel {
+  margin-bottom: 22px;
+}
+
+.format-lead {
+  max-width: 72ch;
+  color: var(--ink-soft);
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+
+.byte-strip {
+  display: flex;
+  gap: 3px;
+  height: 54px;
+  margin-top: 18px;
+}
+
+.byte-strip span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 10px;
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--surface-2);
+  color: var(--ink-soft);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.byte-strip .seg-magic { flex: 4; background: var(--button-bg); color: var(--button-fg); }
+.byte-strip .seg-flag { flex: 4; background: var(--code-bg); color: var(--code-fg); }
+.byte-strip .seg-label { flex: 32; background: var(--surface-3); }
+.byte-strip .seg-created { flex: 8; background: var(--surface-2); }
+.byte-strip .seg-hash { flex: 32; background: #9d341e; color: #fff9f4; }
+.byte-strip .seg-int { flex: 4; background: var(--surface-2); }
+.byte-strip .seg-count { flex: 4; background: var(--surface-2); }
+.byte-strip .seg-global { flex: 8; background: var(--surface-2); }
+
+.format-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 10px;
+  color: var(--ink-faint);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.03em;
+}
+
+.format-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 22px 36px;
+  margin-top: 22px;
+}
+
+.format-block {
+  min-width: 0;
+}
+
+.format-block h3 {
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 560;
+}
+
+.format-block p {
+  margin-top: 5px;
+  color: var(--ink-soft);
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+
+.code-block {
+  margin-top: 12px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  border-radius: 10px;
+  background: var(--code-bg);
+  color: var(--code-fg);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.65;
+  white-space: pre;
+}
+
+.code-block .c {
+  color: #a9c7b9;
+}
+
+.code-block .k {
+  color: var(--code-accent);
+}
+
+.endpoint-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.endpoint-row {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr);
+  gap: 12px;
+  align-items: baseline;
+  padding: 11px 0;
+}
+
+.endpoint-row + .endpoint-row {
+  border-top: 1px solid var(--line);
+}
+
+.endpoint-method {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.endpoint-method[data-method='POST'] { color: var(--ok); }
+.endpoint-method[data-method='DELETE'] { color: var(--bad); }
+
+.endpoint-copy {
+  min-width: 0;
+}
+
+.endpoint-copy code {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.endpoint-copy span {
+  display: block;
+  margin-top: 2px;
+  color: var(--ink-faint);
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+
+.command-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.command-row + .command-row {
+  border-top: 1px solid var(--line);
+}
+
+.command-row code {
+  display: block;
+  min-width: 0;
+  padding: 10px 12px;
+  overflow-x: auto;
+  border-radius: 8px;
+  background: var(--bg-top);
+  border: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.command-row small {
+  display: block;
+  margin-top: 5px;
+  color: var(--ink-faint);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.commands-note {
+  margin-top: 12px;
+  color: var(--ink-faint);
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+
+.ext-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.ext-list code {
+  padding: 3px 7px;
+  border-radius: 5px;
+  background: var(--surface-2);
+  color: var(--ink-soft);
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+.section-gap {
+  margin-top: 22px;
+}
+
+.section-title {
+  margin-bottom: 10px;
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 560;
+  letter-spacing: -0.01em;
+}

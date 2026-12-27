@@ -1,0 +1,21 @@
+// SimHash. hashes holds one 64-bit hash per text feature.
+
+export fn simhash(hashes: u64[]) -> u64 {
+  var votes: i32[64]
+  for f in 0..len(hashes) {
+    let h = hashes[f]
+    for bit in 0..64 {
+      votes[bit] += i32((h >> u64(bit)) & 1) * 2 - 1
+    }
+  }
+  var fp: u64 = 0
+  for bit in 0..64 {
+    if votes[bit] > 0 { fp |= 1 << u64(bit) }
+  }
+  return fp
+}
+
+test "one feature is its own SimHash" {
+  var one: u64[1] = [0x8000000000000005]
+  assert simhash(one) == 0x8000000000000005
+}

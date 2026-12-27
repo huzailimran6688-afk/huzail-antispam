@@ -1,0 +1,57 @@
+// Posting lists you can add to. Each fingerprint is filed under its four 16-bit
+// bands (band 0 is the highest), and lists keep the order items were added in.
+//
+// head, tail: one slot per bucket. next: four slots per item.
+// They hold node + 1, so zeroed memory means "empty".
+
+fn band_key(fp: u64, band: i32) -> i32 {
+  return band * 65536 + i32((fp >> u64(48 - band * 16)) & 0xffff)
+}
+
+// Files items from..to. Returns how many buckets were empty before.
+export fn post_range(prints: u64[], from: i32, to: i32, head: mut i32[], tail: mut i32[], next: mut i32[]) -> i32 {
+  var fresh = 0
+  for item in from..to { fresh += post(prints[item], item, head, tail, next) }
+  return fresh
+}
+
+// Files item under its four bands.
+fn post(fp: u64, item: i32, head: mut i32[], tail: mut i32[], next: mut i32[]) -> i32 {
+  var fresh = 0
+  for band in 0..4 {
+    let key = band_key(fp, band)
+    let node = item * 4 + band
+    next[node] = 0
+    if head[key] == 0 {
+      head[key] = node + 1
+      fresh += 1
+    } else {
+      next[tail[key] - 1] = node + 1
+    }
+    tail[key] = node + 1
+  }
+  return fresh
+}
+
+// Every item sharing a band with target after flipping the bits in one of the
+// masks. Each item is reported once. stamp must be new for every call.
+export fn probe(target: u64, masks: i32[], head: i32[], next: i32[], seen: mut i32[], stamp: i32, hits: mut i32[]) -> i32 {
+  var count = 0
+  for band in 0..4 {
+    let home = band_key(target, band)
+    for m in 0..len(masks) {
+      var node = head[home ^ masks[m]]
+      while node != 0 {
+        let item = (node - 1) >> 2
+        if seen[item] != stamp {
+          seen[item] = stamp
+          hits[count] = item
+          count += 1
+        }
+        node = next[node - 1]
+      }
+    }
+  }
+  return count
+}
+

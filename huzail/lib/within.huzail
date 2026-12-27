@@ -1,0 +1,18 @@
+// Linear scan of a short list: positions within max bits of target.
+export fn within(target: u64, max: i32, prints: u64[], hits: mut i32[]) -> i32 {
+  var count = 0
+  for i in 0..len(prints) {
+    if i32(popcount(prints[i] ^ target)) <= max {
+      hits[count] = i
+      count += 1
+    }
+  }
+  return count
+}
+
+test "keeps only close fingerprints" {
+  var prints: u64[3] = [0, 7, 0xff]
+  var hits: i32[3]
+  assert within(0, 3, prints, hits) == 2
+  assert hits[0] == 0 && hits[1] == 1
+}

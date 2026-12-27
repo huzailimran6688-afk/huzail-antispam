@@ -1,0 +1,1187 @@
+{
+  "corpus": "e241ee5a6d98",
+  "split": "test",
+  "kinds": {
+    "video": {
+      "library": 15,
+      "unseen": 15,
+      "falseRejects": 0,
+      "caught": {
+        "bright": {
+          "hit": 15,
+          "of": 15
+        },
+        "crop10": {
+          "hit": 12,
+          "of": 15
+        },
+        "letterbox": {
+          "hit": 1,
+          "of": 15
+        },
+        "mirror": {
+          "hit": 0,
+          "of": 15
+        },
+        "reencode": {
+          "hit": 15,
+          "of": 15
+        },
+        "speed": {
+          "hit": 12,
+          "of": 15
+        },
+        "trim": {
+          "hit": 8,
+          "of": 15
+        },
+        "watermark": {
+          "hit": 7,
+          "of": 15
+        }
+      },
+      "recall": 0.5833333333333334,
+      "seconds": 88
+    },
+    "audio": {
+      "library": 15,
+      "unseen": 15,
+      "falseRejects": 0,
+      "caught": {
+        "mp3": {
+          "hit": 15,
+          "of": 15
+        },
+        "noise": {
+          "hit": 15,
+          "of": 15
+        },
+        "quiet": {
+          "hit": 15,
+          "of": 15
+        },
+        "speed": {
+          "hit": 0,
+          "of": 15
+        },
+        "trim": {
+          "hit": 0,
+          "of": 15
+        }
+      },
+      "recall": 0.6,
+      "seconds": 25
+    },
+    "image": {
+      "library": 29,
+      "unseen": 29,
+      "falseRejects": 5,
+      "caught": {
+        "border": {
+          "hit": 0,
+          "of": 29
+        },
+        "bright": {
+          "hit": 29,
+          "of": 29
+        },
+        "crop5": {
+          "hit": 26,
+          "of": 29
+        },
+        "crop15": {
+          "hit": 4,
+          "of": 29
+        },
+        "gray": {
+          "hit": 29,
+          "of": 29
+        },
+        "jpeg30": {
+          "hit": 29,
+          "of": 29
+        },
+        "mirror": {
+          "hit": 3,
+          "of": 29
+        },
+        "resize": {
+          "hit": 29,
+          "of": 29
+        },
+        "rotate3": {
+          "hit": 6,
+          "of": 29
+        },
+        "watermark": {
+          "hit": 27,
+          "of": 29
+        }
+      },
+      "recall": 0.6275862068965518,
+      "seconds": 15
+    },
+    "document": {
+      "library": 16,
+      "unseen": 15,
+      "falseRejects": 0,
+      "caught": {
+        "edit5": {
+          "hit": 13,
+          "of": 16
+        },
+        "edit15": {
+          "hit": 1,
+          "of": 16
+        },
+        "edit30": {
+          "hit": 0,
+          "of": 16
+        },
+        "excerpt": {
+          "hit": 9,
+          "of": 16
+        },
+        "padded": {
+          "hit": 11,
+          "of": 16
+        },
+        "shuffled": {
+          "hit": 0,
+          "of": 16
+        }
+      },
+      "recall": 0.3541666666666667,
+      "seconds": 1
+    }
+  },
+  "misses": [
+    {
+      "file": "video/2-letterbox.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/2-mirror.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/2-watermark.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/6-letterbox.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/6-mirror.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/10-letterbox.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/10-mirror.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/14-letterbox.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/14-mirror.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/14-trim.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/18-letterbox.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/18-mirror.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/22-letterbox.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/22-mirror.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/22-watermark.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/26-letterbox.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/26-mirror.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/26-watermark.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/30-letterbox.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/30-mirror.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/34-crop10.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/34-letterbox.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/34-mirror.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/34-trim.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/34-watermark.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/38-mirror.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/38-trim.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/38-watermark.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/42-crop10.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/42-letterbox.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/42-mirror.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/42-trim.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/42-watermark.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/46-crop10.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/46-letterbox.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/46-mirror.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/46-trim.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/46-watermark.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/50-letterbox.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/50-mirror.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/50-speed.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/50-trim.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/54-letterbox.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/54-mirror.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/54-speed.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/54-trim.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/58-letterbox.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/58-mirror.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/58-speed.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/58-watermark.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/2-speed.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/2-trim.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/6-speed.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/6-trim.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/10-speed.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/10-trim.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/14-speed.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/14-trim.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/18-speed.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/18-trim.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/22-speed.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/22-trim.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/26-speed.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/26-trim.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/30-speed.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/30-trim.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/34-speed.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/34-trim.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/38-speed.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/38-trim.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/42-speed.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/42-trim.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/46-speed.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/46-trim.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/50-speed.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/50-trim.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/54-speed.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/54-trim.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/58-speed.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "audio/58-trim.mp3",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/2-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/2-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/2-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/2-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/6-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/6-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/6-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/6-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/10-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/10-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/10-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/14-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/14-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/14-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/14-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/18-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/18-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/18-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/18-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/22-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/22-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/22-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/22-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/26-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/26-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/26-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/26-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/30-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/30-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/30-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/30-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/34-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/34-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/34-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/38-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/38-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/38-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/42-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/42-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/42-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/46-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/46-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/46-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/46-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/50-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/50-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/50-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/50-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/54-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/54-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/54-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/54-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/58-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/58-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/58-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/58-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/62-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/62-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/62-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/62-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/66-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/66-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/66-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/66-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/70-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/70-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/70-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/70-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/74-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/78-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/82-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/82-crop5.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/82-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/82-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/82-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/82-watermark.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/86-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/86-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/86-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/90-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/90-crop5.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/90-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/90-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/90-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/90-watermark.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/94-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/94-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/94-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/94-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/98-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/98-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/98-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/98-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/102-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/102-crop5.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/102-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/102-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/106-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/106-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/106-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/106-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/110-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/110-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/110-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/110-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/114-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/114-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/114-mirror.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/2-edit15.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/2-edit30.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/2-padded.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/2-shuffled.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/6-edit15.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/6-edit30.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/6-excerpt.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/6-padded.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/6-shuffled.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/10-edit15.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/10-edit30.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/10-shuffled.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/14-edit5.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/14-edit30.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/14-excerpt.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/14-padded.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/14-shuffled.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/18-edit15.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/18-edit30.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/18-excerpt.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/18-shuffled.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/22-edit15.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/22-edit30.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/22-padded.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/22-shuffled.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/26-edit5.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/26-edit15.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/26-edit30.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/26-shuffled.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/30-edit15.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/30-edit30.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/30-shuffled.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/34-edit15.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/34-edit30.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/34-excerpt.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/34-shuffled.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/38-edit15.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/38-edit30.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/38-shuffled.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/42-edit15.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/42-edit30.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/42-excerpt.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/42-padded.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/42-shuffled.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/46-edit15.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/46-edit30.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/46-shuffled.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/50-edit15.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/50-edit30.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/50-shuffled.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/54-edit5.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/54-edit15.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/54-edit30.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/54-shuffled.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/58-edit15.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/58-edit30.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/58-excerpt.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/58-shuffled.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/62-edit15.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/62-edit30.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/62-excerpt.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/62-shuffled.txt",
+      "rejectedAsOther": false
+    }
+  ],
+  "falseRejects": [
+    {
+      "file": "image/78.png",
+      "matched": "74.png",
+      "method": "dhash-bands"
+    },
+    {
+      "file": "image/86.png",
+      "matched": "74.png",
+      "method": "dhash-bands"
+    },
+    {
+      "file": "image/75.png",
+      "matched": "74.png",
+      "method": "dhash-bands"
+    },
+    {
+      "file": "image/79.png",
+      "matched": "74.png",
+      "method": "dhash-bands"
+    },
+    {
+      "file": "image/87.png",
+      "matched": "74.png",
+      "method": "dhash-bands"
+    }
+  ]
+}

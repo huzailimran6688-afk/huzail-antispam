@@ -1,0 +1,74 @@
+// pHash, dHash and variance. Bit-for-bit the same as src/fingerprint.js.
+
+fn sort(values: mut f64[]) {
+  for i in 1..len(values) {
+    let item = values[i]
+    var j = i - 1
+    while j >= 0 {
+      if values[j] <= item { break }
+      values[j + 1] = values[j]
+      j -= 1
+    }
+    values[j + 1] = item
+  }
+}
+
+// gray is 32x32. cosines is 8 rows of 32 DCT terms.
+export fn phash(gray: u8[], cosines: f64[]) -> u64 {
+  var temp: f64[256]
+  for u in 0..8 {
+    for y in 0..32 {
+      var sum = 0.0
+      for x in 0..32 { sum += f64(gray[y * 32 + x]) * cosines[u * 32 + x] }
+      temp[u * 32 + y] = sum
+    }
+  }
+
+  var coeffs: f64[64]
+  var sorted: f64[64]
+  for u in 0..8 {
+    for v in 0..8 {
+      var sum = 0.0
+      for y in 0..32 { sum += temp[u * 32 + y] * cosines[v * 32 + y] }
+      coeffs[u * 8 + v] = sum
+      sorted[u * 8 + v] = sum
+    }
+  }
+  sort(sorted)
+
+  let median = (sorted[31] + sorted[32]) / 2.0
+  var fp: u64 = 0
+  for i in 0..64 {
+    if coeffs[i] > median { fp |= 1 << u64(i) }
+  }
+  return fp
+}
+
+// gray is a 9x8 strip.
+export fn dhash(gray: u8[]) -> u64 {
+  var fp: u64 = 0
+  for y in 0..8 {
+    for x in 0..8 {
+      if gray[y * 9 + x] > gray[y * 9 + x + 1] { fp |= 1 << u64(y * 8 + x) }
+    }
+  }
+  return fp
+}
+
+export fn variance(gray: u8[]) -> f64 {
+  var sum = 0.0
+  for i in 0..len(gray) { sum += f64(gray[i]) }
+  let mean = sum / f64(len(gray))
+  var squares = 0.0
+  for i in 0..len(gray) {
+    let d = f64(gray[i]) - mean
+    squares += d * d
+  }
+  return squares / f64(len(gray))
+}
+
+test "a flat strip has an empty dHash" {
+  var gray: u8[72]
+  assert dhash(gray) == 0
+  assert variance(gray) == 0.0
+}

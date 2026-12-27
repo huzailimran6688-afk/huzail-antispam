@@ -1,0 +1,24 @@
+{
+  "name": "huzail",
+  "version": "0.3.0",
+  "description": "A small typed language for hot loops. Compiles to WebAssembly and imports straight into Node.",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "exports": {
+    ".": "./index.js",
+    "./register": "./register.js"
+  },
+  "bin": {
+    "huzail": "./cli.js"
+  },
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "author": "Huzail Imran",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/huzailimran6688-afk/huzail-antispam.git",
+    "directory": "huzail"
+  },
+  "homepage": "https://github.com/huzailimran6688-afk/huzail-antispam#readme"
+}

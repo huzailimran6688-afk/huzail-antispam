@@ -1,0 +1,8 @@
+// How many fingerprints in the library are within `limit` bits of the target?
+export fn countDuplicates(target: u64, library: u64[], limit: i32) -> i32 {
+  var count = 0
+  for i in 0..len(library) {
+    if i32(popcount(target ^ library[i])) <= limit { count += 1 }
+  }
+  return count
+}

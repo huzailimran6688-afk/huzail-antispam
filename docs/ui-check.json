@@ -1,0 +1,1124 @@
+{
+  "generatedAt": "2026-12-27T00:59:47.540Z",
+  "chrome": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "summary": {
+    "passed": 149,
+    "total": 149,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "section": "scan desk, empty library",
+      "name": "document title names the Scan view",
+      "pass": true,
+      "detail": "Scan | Huzail Antispam"
+    },
+    {
+      "section": "scan desk, empty library",
+      "name": "engine status reads online with zero labels",
+      "pass": true,
+      "detail": "0 labels · 0 intervals"
+    },
+    {
+      "section": "scan desk, empty library",
+      "name": "Scan nav link is marked aria-current=\"page\"",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "scan desk, empty library",
+      "name": "headline stats start at zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "scan desk, empty library",
+      "name": "drop zone explains the intake step",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "scan desk, empty library",
+      "name": "drop zone is a keyboard focusable button",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "scan desk, empty library",
+      "name": "drop zone states the real 512 MB upload limit from engine metadata",
+      "pass": true,
+      "detail": "Up to 512 MB · original upload removed after scanning"
+    },
+    {
+      "section": "scan desk, empty library",
+      "name": "default intervals come from the engine metadata",
+      "pass": true,
+      "detail": "Video=1,000 ms|Audio=Peak pairs|Documents=4-word phrases|Images=3 views|Binary=1.0 MB"
+    },
+    {
+      "section": "scan desk, empty library",
+      "name": "recent decisions panel shows its empty state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "scan desk, empty library",
+      "name": "no verdict report is shown before the first scan",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "scan desk, empty library",
+      "name": "rendered contrast >= 4.5:1 for .lede",
+      "pass": true,
+      "detail": "8.06:1 (#4b453b on #f2ecdf)"
+    },
+    {
+      "section": "scan desk, empty library",
+      "name": "rendered contrast >= 4.5:1 for .defaults dt",
+      "pass": true,
+      "detail": "6.63:1 (#5f584c on #fbf8f1)"
+    },
+    {
+      "section": "scan desk, empty library",
+      "name": "rendered contrast >= 4.5:1 for .engine-status .status-sub",
+      "pass": true,
+      "detail": "7:1 (#cfe0d7 on #1d4d3f)"
+    },
+    {
+      "section": "scan desk, empty library",
+      "name": "rendered contrast >= 4.5:1 for .recent-empty",
+      "pass": true,
+      "detail": "6.63:1 (#5f584c on #fbf8f1)"
+    },
+    {
+      "section": "library empty state",
+      "name": "empty library explains what to do next",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library empty state",
+      "name": "empty library links to the Scan desk",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library empty state",
+      "name": "library header totals are zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library empty state",
+      "name": "every kind tab shows a zero count",
+      "pass": true,
+      "detail": "0,0,0,0,0,0"
+    },
+    {
+      "section": "library empty state",
+      "name": "Library nav link is marked aria-current=\"page\"",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library empty state",
+      "name": "\"Go to Scan\" returns to the intake desk",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "upload and register a document",
+      "name": "file chooser selects the document and detects its kind",
+      "pass": true,
+      "detail": "handbook-original.txt"
+    },
+    {
+      "section": "upload and register a document",
+      "name": "verdict reads Registered",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "upload and register a document",
+      "name": "registered file receives a typed document label",
+      "pass": true,
+      "detail": "HZA-DOC-71F9BF9F1967"
+    },
+    {
+      "section": "upload and register a document",
+      "name": "verdict report receives keyboard focus after scanning",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "upload and register a document",
+      "name": "report states the stored interval count",
+      "pass": true,
+      "detail": "86 total"
+    },
+    {
+      "section": "upload and register a document",
+      "name": "report states the phrase step",
+      "pass": true,
+      "detail": "phrases of 4 words"
+    },
+    {
+      "section": "upload and register a document",
+      "name": "report lists the binary size and SHA-256",
+      "pass": true,
+      "detail": "2.8 KB HZAS v1"
+    },
+    {
+      "section": "upload and register a document",
+      "name": "report shows the index candidates checked",
+      "pass": true,
+      "detail": "Checked 0 candidates via the Boolean index"
+    },
+    {
+      "section": "upload and register a document",
+      "name": "interval trace draws one bar per stored interval",
+      "pass": true,
+      "detail": "86 bars vs 86 intervals"
+    },
+    {
+      "section": "upload and register a document",
+      "name": "registered report offers detail, download, and rescan actions",
+      "pass": true,
+      "detail": "Open signature | Download binary | Scan another file"
+    },
+    {
+      "section": "upload and register a document",
+      "name": "header stats update to one label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "upload and register a document",
+      "name": "recent decisions lists the new registration",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "reject a copied document",
+      "name": "verdict reads Copy rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "reject a copied document",
+      "name": "rejection points at the matching signature",
+      "pass": true,
+      "detail": "HZA-DOC-71F9BF9F1967 vs HZA-DOC-71F9BF9F1967"
+    },
+    {
+      "section": "reject a copied document",
+      "name": "rejection explains the match and that nothing was stored",
+      "pass": true,
+      "detail": "handbook-light-edit.txt matches HZA-DOC-71F9BF9F1967 (handbook-original.txt). 82 of 91 intervals matched the stored signature. The upload was not added to the library."
+    },
+    {
+      "section": "reject a copied document",
+      "name": "rejection reports similarity and matched intervals",
+      "pass": true,
+      "detail": "90.1% (82 of 91 intervals)"
+    },
+    {
+      "section": "reject a copied document",
+      "name": "rejection names the phrase verification method",
+      "pass": true,
+      "detail": "Shared phrases winnow-phrases"
+    },
+    {
+      "section": "reject a copied document",
+      "name": "rejection reports at least one index candidate",
+      "pass": true,
+      "detail": "Checked 1 candidate via the Boolean index"
+    },
+    {
+      "section": "reject a copied document",
+      "name": "interval trace marks matched and unmatched bars",
+      "pass": true,
+      "detail": "82 matched, 9 unmatched"
+    },
+    {
+      "section": "reject a copied document",
+      "name": "blocked-copy stat increments",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "reject a copied document",
+      "name": "recent decisions shows the rejection first",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "register a second document",
+      "name": "a distinct document registers under a new label",
+      "pass": true,
+      "detail": "HZA-DOC-BB04BFFBA738"
+    },
+    {
+      "section": "register a second document",
+      "name": "library totals now show two labels and one blocked copy",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "register a second document",
+      "name": "recent decisions holds three entries in order",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "signature detail dialog",
+      "name": "detail dialog opens with the signature title and label",
+      "pass": true,
+      "detail": "compost-guide.txt / HZA-DOC-BB04BFFBA738"
+    },
+    {
+      "section": "signature detail dialog",
+      "name": "detail dialog lists label, hashes, binary, and usage facts",
+      "pass": true,
+      "detail": "Label, Kind, Registered, Interval, Source, Extractor, Source SHA-256, Binary, Binary SHA-256, Copies blocked"
+    },
+    {
+      "section": "signature detail dialog",
+      "name": "record table shows the stored interval records",
+      "pass": true,
+      "detail": "60 rows"
+    },
+    {
+      "section": "signature detail dialog",
+      "name": "first record row carries sequence, offset, span, and 64-bit fingerprint",
+      "pass": true,
+      "detail": "0 | 3 | 4 | 190a5495aa269321"
+    },
+    {
+      "section": "signature detail dialog",
+      "name": "detail dialog links to the .hza download",
+      "pass": true,
+      "detail": "/api/library/HZA-DOC-BB04BFFBA738/binary"
+    },
+    {
+      "section": "signature detail dialog",
+      "name": "Escape closes the dialog and returns focus to its trigger",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "library header totals match the engine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "ledger lists both signatures, newest first",
+      "pass": true,
+      "detail": "Document HZA-DOC-BB04BFFBA738 Dec 27, 20 || Document HZA-DOC-71F9BF9F1967 Dec 27, 20"
+    },
+    {
+      "section": "library ledger",
+      "name": "kind tabs show per-kind counts",
+      "pass": true,
+      "detail": "{\"all\":\"2\",\"video\":\"0\",\"audio\":\"0\",\"image\":\"0\",\"document\":\"2\",\"binary\":\"0\"}"
+    },
+    {
+      "section": "library ledger",
+      "name": "ledger summary totals the visible records",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "toolbar Clear filters stays hidden while no filter is active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "filtering to an empty kind shows the filter empty state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "filter empty state explains the active filter",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "kind tab reflects its pressed state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "summary compares shown and total signatures",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "toolbar Clear filters appears once a filter is active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "Clear filters restores every row and returns focus to search",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "kind tab resets to All",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "toolbar Clear filters hides again after clearing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "search narrows the ledger by filename",
+      "pass": true,
+      "detail": " Document HZA-DOC-71F9BF9F1967 Dec 27, 2026 handbook-original.txt 2.0 KB · SHA ae17a7c166d9… 86 4-word phrases 2.8 KB HZAS · e8c84544c7… Open "
+    },
+    {
+      "section": "library ledger",
+      "name": "summary echoes the search text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "search with no hits shows the filter empty state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "search box is cleared by Clear filters",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "kind filter and search combine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "toolbar Clear filters is offered while results are still showing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "toolbar Clear filters resets kind and search from a non-empty result set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "library row opens the signature detail dialog",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "binary download link serves the stored .hza file",
+      "pass": true,
+      "detail": "200 2048 bytes"
+    },
+    {
+      "section": "library ledger",
+      "name": "removal asks for confirmation first",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "confirmation moves focus to the destructive choice",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "Keep signature cancels removal and restores focus",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "confirming removal closes the dialog and shows a toast",
+      "pass": true,
+      "detail": "Removed HZA-DOC-BB04BFFBA738 from the library"
+    },
+    {
+      "section": "library ledger",
+      "name": "removed signature disappears from the ledger and totals",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "library ledger",
+      "name": "removed signature binary is no longer served",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "re-register after removal",
+      "name": "content removed from the library registers again as new",
+      "pass": true,
+      "detail": "HZA-DOC-59F8502A1A1C vs old HZA-DOC-BB04BFFBA738"
+    },
+    {
+      "section": "re-register after removal",
+      "name": "library is back to two labels after re-registering",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "activity ledger",
+      "name": "activity totals match the four checks so far",
+      "pass": true,
+      "detail": "3,1,0,4"
+    },
+    {
+      "section": "activity ledger",
+      "name": "activity toolbar reports how many checks are shown",
+      "pass": true,
+      "detail": "Showing 4 checks"
+    },
+    {
+      "section": "activity ledger",
+      "name": "activity lists four rows, newest first",
+      "pass": true,
+      "detail": "Registered n/a compost-guide.txt 1.6 KB · 8  || Registered n/a compost-guide.txt 1.6 KB · 7  || Rejected Shared phrases handbook-light-edit. || Registered n/a handbook-original.txt 2.0 KB "
+    },
+    {
+      "section": "activity ledger",
+      "name": "rejected row carries similarity, interval count, and matched label",
+      "pass": true,
+      "detail": "Rejected Shared phrases handbook-light-edit.txt 2.0 KB · 6 ms Document 90.1% 82 of 91 intervals HZA-DOC-71F9BF9F1967 matched signature Dec 27, 2026, 05:59 AM"
+    },
+    {
+      "section": "activity ledger",
+      "name": "registered rows link their stored labels, including the removed one",
+      "pass": true,
+      "detail": "true true"
+    },
+    {
+      "section": "activity ledger",
+      "name": "opening a removed signature shows a clear not-in-library error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "activity ledger",
+      "name": "error state offers a retry action",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "activity ledger",
+      "name": "opening a live signature from activity shows its records",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "activity ledger",
+      "name": "the dialog close button closes the detail sheet",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "activity ledger",
+      "name": "Refresh ledger reloads rows and updates the timestamp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "activity ledger",
+      "name": "focus returns to the refresh button after reloading",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "engine reference",
+      "name": "document title names the Engine reference view",
+      "pass": true,
+      "detail": "Engine reference | Huzail Antispam"
+    },
+    {
+      "section": "engine reference",
+      "name": "runtime lists ffmpeg and yt-dlp",
+      "pass": true,
+      "detail": "ffmpeg,yt-dlp"
+    },
+    {
+      "section": "engine reference",
+      "name": "ffmpeg reports Ready",
+      "pass": true,
+      "detail": "Ready"
+    },
+    {
+      "section": "engine reference",
+      "name": "yt-dlp is reported as optional or ready, never missing",
+      "pass": true,
+      "detail": "Ready"
+    },
+    {
+      "section": "engine reference",
+      "name": "no required runtime tool is flagged missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "engine reference",
+      "name": "rule panel shows version 2 and five kind rules",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "engine reference",
+      "name": "rule notes describe the Boolean probe guarantee",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "engine reference",
+      "name": "video rule states that sound alone never rejects a video",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "engine reference",
+      "name": "binary panel documents the 96-byte header and 32-byte records",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "engine reference",
+      "name": "binary panel shows big-endian header and record layouts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "engine reference",
+      "name": "HTTP API section lists all eight endpoints",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "engine reference",
+      "name": "terminal section lists six copyable commands",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "engine reference",
+      "name": "live index totals match the engine",
+      "pass": true,
+      "detail": "147 vs 147"
+    },
+    {
+      "section": "engine reference",
+      "name": "rendered contrast >= 4.5:1 for .lede",
+      "pass": true,
+      "detail": "8.06:1 (#4b453b on #f2ecdf)"
+    },
+    {
+      "section": "engine reference",
+      "name": "rendered contrast >= 4.5:1 for .tool-row span:not(.tag)",
+      "pass": true,
+      "detail": "6.63:1 (#5f584c on #fbf8f1)"
+    },
+    {
+      "section": "engine reference",
+      "name": "rendered contrast >= 4.5:1 for .rule-row dd",
+      "pass": true,
+      "detail": "8.94:1 (#4b453b on #fbf8f1)"
+    },
+    {
+      "section": "engine reference",
+      "name": "rendered contrast >= 4.5:1 for .endpoint-copy span",
+      "pass": true,
+      "detail": "6.63:1 (#5f584c on #fbf8f1)"
+    },
+    {
+      "section": "engine reference",
+      "name": "rendered contrast >= 4.5:1 for .format-lead",
+      "pass": true,
+      "detail": "8.94:1 (#4b453b on #fbf8f1)"
+    },
+    {
+      "section": "engine reference",
+      "name": "rendered contrast >= 4.5:1 for .commands-note",
+      "pass": true,
+      "detail": "6.63:1 (#5f584c on #fbf8f1)"
+    },
+    {
+      "section": "engine reference",
+      "name": "rendered contrast >= 4.5:1 for .engine-status .status-sub",
+      "pass": true,
+      "detail": "7:1 (#cfe0d7 on #1d4d3f)"
+    },
+    {
+      "section": "engine reference",
+      "name": "Copy puts the command on the clipboard and confirms with a toast",
+      "pass": true,
+      "detail": "Command copied"
+    },
+    {
+      "section": "theme toggle and dark contrast",
+      "name": "theme toggle switches the page to dark",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "theme toggle and dark contrast",
+      "name": "toggle label and accessible name switch to Day",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "theme toggle and dark contrast",
+      "name": "dark theme visibly changes the rendered background",
+      "pass": true,
+      "detail": "rgb(242, 236, 223) -> rgb(19, 21, 17)"
+    },
+    {
+      "section": "theme toggle and dark contrast",
+      "name": "rendered contrast >= 4.5:1 for .lede",
+      "pass": true,
+      "detail": "10.6:1 (#cbc4b6 on #131511)"
+    },
+    {
+      "section": "theme toggle and dark contrast",
+      "name": "rendered contrast >= 4.5:1 for .tool-row span:not(.tag)",
+      "pass": true,
+      "detail": "6.5:1 (#a8a193 on #1c1f19)"
+    },
+    {
+      "section": "theme toggle and dark contrast",
+      "name": "rendered contrast >= 4.5:1 for .rule-row dd",
+      "pass": true,
+      "detail": "9.62:1 (#cbc4b6 on #1c1f19)"
+    },
+    {
+      "section": "theme toggle and dark contrast",
+      "name": "rendered contrast >= 4.5:1 for .endpoint-copy span",
+      "pass": true,
+      "detail": "6.5:1 (#a8a193 on #1c1f19)"
+    },
+    {
+      "section": "theme toggle and dark contrast",
+      "name": "rendered contrast >= 4.5:1 for .format-lead",
+      "pass": true,
+      "detail": "9.62:1 (#cbc4b6 on #1c1f19)"
+    },
+    {
+      "section": "theme toggle and dark contrast",
+      "name": "rendered contrast >= 4.5:1 for .commands-note",
+      "pass": true,
+      "detail": "6.5:1 (#a8a193 on #1c1f19)"
+    },
+    {
+      "section": "theme toggle and dark contrast",
+      "name": "rendered contrast >= 4.5:1 for .engine-status .status-sub",
+      "pass": true,
+      "detail": "9.9:1 (#b4c5bc on #0e1a15)"
+    },
+    {
+      "section": "theme toggle and dark contrast",
+      "name": "dark theme persists across a reload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "theme toggle and dark contrast",
+      "name": "theme control offers Day after reload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "theme toggle and dark contrast",
+      "name": "theme toggle returns to light and remembers it",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "keyboard navigation and focus",
+      "name": "first Tab stop is the skip link, visible in the viewport",
+      "pass": true,
+      "detail": "{\"cls\":\"skip-link\",\"top\":12,\"height\":44,\"width\":146.21875}"
+    },
+    {
+      "section": "keyboard navigation and focus",
+      "name": "activating the skip link moves focus to main content",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "keyboard navigation and focus",
+      "name": "next Tab stop is the drop zone",
+      "pass": true,
+      "detail": "{\"id\":\"dropzone\",\"outlineStyle\":\"solid\",\"outlineWidth\":\"2px\",\"outlineColor\":\"rgb(28, 26, 22)\"}"
+    },
+    {
+      "section": "keyboard navigation and focus",
+      "name": "keyboard focus draws a visible 2px outline on the drop zone",
+      "pass": true,
+      "detail": "{\"id\":\"dropzone\",\"outlineStyle\":\"solid\",\"outlineWidth\":\"2px\",\"outlineColor\":\"rgb(28, 26, 22)\"}"
+    },
+    {
+      "section": "keyboard navigation and focus",
+      "name": "Enter on a focused nav link opens that view",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "keyboard navigation and focus",
+      "name": "nav aria-current follows keyboard navigation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "keyboard navigation and focus",
+      "name": "Enter on the focused theme toggle switches theme and back",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "mobile layout at 390x844",
+      "name": "mobile header keeps navigation in one horizontal row",
+      "pass": true,
+      "detail": "{\"sidebarHeight\":119,\"sidebarTop\":0,\"linksSameRow\":true,\"footDisplay\":\"none\"}"
+    },
+    {
+      "section": "mobile layout at 390x844",
+      "name": "rejected copy verdict renders at mobile width",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "mobile layout at 390x844",
+      "name": "Scan view has no horizontal overflow at 390px",
+      "pass": true,
+      "detail": "{\"scrollWidth\":390,\"innerWidth\":390,\"overflow\":0}"
+    },
+    {
+      "section": "mobile layout at 390x844",
+      "name": "visible mobile controls keep a 44px minimum height",
+      "pass": true,
+      "detail": "9 controls, smallest 44px (Night)"
+    },
+    {
+      "section": "mobile layout at 390x844",
+      "name": "library swaps the table for cards on mobile",
+      "pass": true,
+      "detail": "{\"cards\":2,\"cardsDisplay\":\"flex\",\"tableDisplay\":\"none\"}"
+    },
+    {
+      "section": "mobile layout at 390x844",
+      "name": "Library view has no horizontal overflow at 390px",
+      "pass": true,
+      "detail": "{\"scrollWidth\":390,\"innerWidth\":390,\"overflow\":0}"
+    },
+    {
+      "section": "mobile layout at 390x844",
+      "name": "signature dialog fills the mobile viewport without sideways scroll",
+      "pass": true,
+      "detail": "{\"width\":390,\"height\":844,\"left\":0,\"innerWidth\":390,\"innerHeight\":844,\"bodyOverflow\":0,\"actions\":4}"
+    },
+    {
+      "section": "mobile layout at 390x844",
+      "name": "mobile dialog close button meets the 44px target",
+      "pass": true,
+      "detail": "44px"
+    },
+    {
+      "section": "mobile layout at 390x844",
+      "name": "Activity view uses cards on mobile and stays inside 390px",
+      "pass": true,
+      "detail": "{\"stats\":[\"3\",\"2\",\"0\",\"5\"],\"cards\":5,\"tableDisplay\":\"none\"} overflow 0"
+    },
+    {
+      "section": "mobile layout at 390x844",
+      "name": "Engine reference has no horizontal overflow at 390px",
+      "pass": true,
+      "detail": "{\"scrollWidth\":390,\"innerWidth\":390,\"overflow\":0}"
+    },
+    {
+      "section": "mobile layout at 390x844",
+      "name": "byte strip and code blocks stay inside the mobile column",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "final consistency",
+      "name": "no rendered element carries an inline style attribute under the strict CSP",
+      "pass": true,
+      "detail": "0 elements with style=\"\""
+    },
+    {
+      "section": "final consistency",
+      "name": "browser reported no console errors, page errors, or failed requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "section": "final consistency",
+      "name": "only the deliberate removed-signature lookup returned an HTTP error",
+      "pass": true,
+      "detail": "[{\"status\":404,\"method\":\"GET\",\"path\":\"/api/library/HZA-DOC-BB04BFFBA738\"}]"
+    },
+    {
+      "section": "final consistency",
+      "name": "engine and UI agree on final totals",
+      "pass": true,
+      "detail": "{\"status\":\"ok\",\"labels\":2,\"scans\":{\"registered\":3,\"rejected\":2,\"unique\":0,\"total\":5}}"
+    },
+    {
+      "section": "final consistency",
+      "name": "every stored signature binary verifies against its database row",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "section": "final consistency",
+      "name": "no scan interval records leaked into the temp folder",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "screenshots": [
+    "docs/screenshots/01-scan-empty.png",
+    "docs/screenshots/02-library-empty.png",
+    "docs/screenshots/03-scan-registered.png",
+    "docs/screenshots/04-scan-rejected.png",
+    "docs/screenshots/05-detail-dialog.png",
+    "docs/screenshots/06-library.png",
+    "docs/screenshots/07-library-filter-empty.png",
+    "docs/screenshots/08-activity.png",
+    "docs/screenshots/09-detail-missing.png",
+    "docs/screenshots/10-engine.png",
+    "docs/screenshots/11-engine-dark.png",
+    "docs/screenshots/12-keyboard-focus.png",
+    "docs/screenshots/13-mobile-scan.png",
+    "docs/screenshots/14-mobile-library.png",
+    "docs/screenshots/15-mobile-detail.png",
+    "docs/screenshots/16-mobile-engine.png"
+  ],
+  "contrast": [
+    {
+      "section": "scan desk, empty library",
+      "selector": ".lede",
+      "theme": "light",
+      "fg": "#4b453b",
+      "bg": "#f2ecdf",
+      "ratio": 8.06,
+      "fontSize": "17px",
+      "text": "Drop in a video, document, image, audio file, or"
+    },
+    {
+      "section": "scan desk, empty library",
+      "selector": ".defaults dt",
+      "theme": "light",
+      "fg": "#5f584c",
+      "bg": "#fbf8f1",
+      "ratio": 6.63,
+      "fontSize": "12px",
+      "text": "Video"
+    },
+    {
+      "section": "scan desk, empty library",
+      "selector": ".engine-status .status-sub",
+      "theme": "light",
+      "fg": "#cfe0d7",
+      "bg": "#1d4d3f",
+      "ratio": 7,
+      "fontSize": "12px",
+      "text": "0 labels · 0 intervals"
+    },
+    {
+      "section": "scan desk, empty library",
+      "selector": ".recent-empty",
+      "theme": "light",
+      "fg": "#5f584c",
+      "bg": "#fbf8f1",
+      "ratio": 6.63,
+      "fontSize": "14px",
+      "text": "No uploads have been checked yet. Your first sca"
+    },
+    {
+      "section": "engine reference",
+      "selector": ".lede",
+      "theme": "light",
+      "fg": "#4b453b",
+      "bg": "#f2ecdf",
+      "ratio": 8.06,
+      "fontSize": "17px",
+      "text": "Huzail Antispam turns every upload into fixed-wi"
+    },
+    {
+      "section": "engine reference",
+      "selector": ".tool-row span:not(.tag)",
+      "theme": "light",
+      "fg": "#5f584c",
+      "bg": "#fbf8f1",
+      "ratio": 6.63,
+      "fontSize": "12.5px",
+      "text": "Reads video and audio files · bundled binary"
+    },
+    {
+      "section": "engine reference",
+      "selector": ".rule-row dd",
+      "theme": "light",
+      "fg": "#4b453b",
+      "bg": "#fbf8f1",
+      "ratio": 8.94,
+      "fontSize": "13.5px",
+      "text": "A document is a copy when at least 25% of its fo"
+    },
+    {
+      "section": "engine reference",
+      "selector": ".endpoint-copy span",
+      "theme": "light",
+      "fg": "#5f584c",
+      "bg": "#fbf8f1",
+      "ratio": 6.63,
+      "fontSize": "12.5px",
+      "text": "Raw upload body. Fingerprints, searches, then re"
+    },
+    {
+      "section": "engine reference",
+      "selector": ".format-lead",
+      "theme": "light",
+      "fg": "#4b453b",
+      "bg": "#fbf8f1",
+      "ratio": 8.94,
+      "fontSize": "14.5px",
+      "text": "Every unmatched upload is stored as one .hza bin"
+    },
+    {
+      "section": "engine reference",
+      "selector": ".commands-note",
+      "theme": "light",
+      "fg": "#5f584c",
+      "bg": "#fbf8f1",
+      "ratio": 6.63,
+      "fontSize": "12.5px",
+      "text": "Terminal commands use the same data folder as th"
+    },
+    {
+      "section": "engine reference",
+      "selector": ".engine-status .status-sub",
+      "theme": "light",
+      "fg": "#cfe0d7",
+      "bg": "#1d4d3f",
+      "ratio": 7,
+      "fontSize": "12px",
+      "text": "2 labels · 147 intervals"
+    },
+    {
+      "section": "theme toggle and dark contrast",
+      "selector": ".lede",
+      "theme": "dark",
+      "fg": "#cbc4b6",
+      "bg": "#131511",
+      "ratio": 10.6,
+      "fontSize": "17px",
+      "text": "Huzail Antispam turns every upload into fixed-wi"
+    },
+    {
+      "section": "theme toggle and dark contrast",
+      "selector": ".tool-row span:not(.tag)",
+      "theme": "dark",
+      "fg": "#a8a193",
+      "bg": "#1c1f19",
+      "ratio": 6.5,
+      "fontSize": "12.5px",
+      "text": "Reads video and audio files · bundled binary"
+    },
+    {
+      "section": "theme toggle and dark contrast",
+      "selector": ".rule-row dd",
+      "theme": "dark",
+      "fg": "#cbc4b6",
+      "bg": "#1c1f19",
+      "ratio": 9.62,
+      "fontSize": "13.5px",
+      "text": "A document is a copy when at least 25% of its fo"
+    },
+    {
+      "section": "theme toggle and dark contrast",
+      "selector": ".endpoint-copy span",
+      "theme": "dark",
+      "fg": "#a8a193",
+      "bg": "#1c1f19",
+      "ratio": 6.5,
+      "fontSize": "12.5px",
+      "text": "Raw upload body. Fingerprints, searches, then re"
+    },
+    {
+      "section": "theme toggle and dark contrast",
+      "selector": ".format-lead",
+      "theme": "dark",
+      "fg": "#cbc4b6",
+      "bg": "#1c1f19",
+      "ratio": 9.62,
+      "fontSize": "14.5px",
+      "text": "Every unmatched upload is stored as one .hza bin"
+    },
+    {
+      "section": "theme toggle and dark contrast",
+      "selector": ".commands-note",
+      "theme": "dark",
+      "fg": "#a8a193",
+      "bg": "#1c1f19",
+      "ratio": 6.5,
+      "fontSize": "12.5px",
+      "text": "Terminal commands use the same data folder as th"
+    },
+    {
+      "section": "theme toggle and dark contrast",
+      "selector": ".engine-status .status-sub",
+      "theme": "dark",
+      "fg": "#b4c5bc",
+      "bg": "#0e1a15",
+      "ratio": 9.9,
+      "fontSize": "12px",
+      "text": "2 labels · 147 intervals"
+    }
+  ],
+  "consoleErrors": [],
+  "failedRequests": [],
+  "httpFailures": [
+    {
+      "status": 404,
+      "method": "GET",
+      "path": "/api/library/HZA-DOC-BB04BFFBA738"
+    }
+  ]
+}

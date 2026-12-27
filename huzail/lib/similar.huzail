@@ -1,0 +1,82 @@
+// Kernels behind `similar` rules. The layout (bands, widths, radii) is chosen by
+// huzail/similar.js. A band is `mask` bits of a fingerprint starting at `shift`.
+
+// Moves bits to new positions. Hamming distance does not change, so results stay exact.
+export fn permute(prints: u64[], table: u64[], out: mut u64[]) {
+  for i in 0..len(prints) {
+    let v = prints[i]
+    var moved: u64 = 0
+    for byte in 0..8 {
+      moved |= table[byte * 256 + i32((v >> u64(byte * 8)) & 0xff)]
+    }
+    out[i] = moved
+  }
+}
+
+// How many (a, b) pairs agree to within `radius` bits inside one band?
+export fn close_pairs(a: u64[], b: u64[], shift: u64, mask: u64, radius: i32) -> i32 {
+  var count = 0
+  for i in 0..len(a) {
+    let x = a[i]
+    for j in 0..len(b) {
+      if i32(popcount(((x ^ b[j]) >> shift) & mask)) <= radius { count += 1 }
+    }
+  }
+  return count
+}
+
+// Counting sort into buckets. keys holds each fingerprint next to its id, so a
+// search reads memory in order instead of jumping around.
+export fn build_band(prints: u64[], shift: u64, mask: u64, start: mut i32[], ids: mut i32[], keys: mut u64[]) {
+  for i in 0..len(start) { start[i] = 0 }
+  for i in 0..len(prints) { start[i32((prints[i] >> shift) & mask)] += 1 }
+  for b in 1..len(start) - 1 { start[b] += start[b - 1] }
+  var i = len(prints) - 1
+  while i >= 0 {
+    let b = i32((prints[i] >> shift) & mask)
+    start[b] -= 1
+    ids[start[b]] = i
+    if len(keys) > 0 { keys[start[b]] = prints[i] }
+    i -= 1
+  }
+  start[len(start) - 1] = len(prints)
+}
+
+// Probes one band. A match that an earlier band would also find is skipped.
+export fn probe_band(
+  target: u64, band: i32, max_distance: i32,
+  shifts: u64[], masks: u64[], radii: i32[], flips: i32[],
+  start: i32[], ids: i32[], keys: u64[], prints: u64[],
+  hits: mut i32[], count: i32
+) -> i32 {
+  var total = count
+  let home = i32((target >> shifts[band]) & masks[band])
+  let inline_keys = len(keys) > 0
+  for f in 0..len(flips) {
+    let bucket = home ^ flips[f]
+    for p in start[bucket]..start[bucket + 1] {
+      var difference: u64 = 0
+      if inline_keys { difference = keys[p] ^ target } else { difference = prints[ids[p]] ^ target }
+      if i32(popcount(difference)) > max_distance { continue }
+      var repeat = false
+      for e in 0..band {
+        if i32(popcount((difference >> shifts[e]) & masks[e])) <= radii[e] { repeat = true }
+      }
+      if repeat { continue }
+      if total < len(hits) { hits[total] = ids[p] }
+      total += 1
+    }
+  }
+  return total
+}
+
+export fn scan(target: u64, prints: u64[], max_distance: i32, hits: mut i32[]) -> i32 {
+  var total = 0
+  for i in 0..len(prints) {
+    if i32(popcount(target ^ prints[i])) <= max_distance {
+      hits[total] = i
+      total += 1
+    }
+  }
+  return total
+}

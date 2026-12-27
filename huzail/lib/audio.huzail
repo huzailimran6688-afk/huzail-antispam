@@ -1,0 +1,95 @@
+// Audio spectral signature. Bit-for-bit the same as src/fingerprint.js.
+
+const SIZE = 1024
+const HOP = 512
+
+// Twiddles for a stage of width 2*half start at index half - 1.
+fn fft(re: mut f64[], im: mut f64[], cos: f64[], sin: f64[]) {
+  let n = len(re)
+  var j = 0
+  for i in 1..n {
+    var bit = n >> 1
+    while (j & bit) != 0 {
+      j ^= bit
+      bit >>= 1
+    }
+    j ^= bit
+    if i < j {
+      let tr = re[i]
+      re[i] = re[j]
+      re[j] = tr
+      let ti = im[i]
+      im[i] = im[j]
+      im[j] = ti
+    }
+  }
+  var half = 1
+  while half < n {
+    var i = 0
+    while i < n {
+      for k in 0..half {
+        let a = i + k
+        let b = a + half
+        let c = cos[half - 1 + k]
+        let s = sin[half - 1 + k]
+        let vr = re[b] * c - im[b] * s
+        let vi = re[b] * s + im[b] * c
+        re[b] = re[a] - vr
+        im[b] = im[a] - vi
+        re[a] += vr
+        im[a] += vi
+      }
+      i += half * 2
+    }
+    half *= 2
+  }
+}
+
+// bands holds 32 pairs of (first bin, end bin).
+export fn audio(pcm: i16[], hann: f64[], cos: f64[], sin: f64[], bands: i32[]) -> u64 {
+  let total = len(pcm)
+  if total < 256 { return 0 }
+  var loudness = 0.0
+  for i in 0..total { loudness += f64(abs(pcm[i])) }
+  if loudness / f64(total) < 8.0 { return 0 } // effectively silent
+
+  var average: f64[96]
+  var re: f64[SIZE]
+  var im: f64[SIZE]
+  let third = (total + 2) / 3
+
+  for t in 0..3 {
+    let start = t * third
+    let end = min(total, start + third)
+    if end - start < 64 { continue }
+
+    var frames = 0
+    var at = start
+    while at + SIZE <= end || frames == 0 {
+      for i in 0..SIZE {
+        var sample = 0
+        if at + i < end { sample = pcm[at + i] }
+        re[i] = f64(sample) / 32768.0 * hann[i]
+        im[i] = 0.0
+      }
+      fft(re, im, cos, sin)
+      for b in 0..32 {
+        let lo = bands[b * 2]
+        let hi = bands[b * 2 + 1]
+        var magnitude = 0.0
+        for k in lo..hi { magnitude += sqrt(re[k] * re[k] + im[k] * im[k]) }
+        average[t * 32 + b] += magnitude / f64(hi - lo)
+      }
+      frames += 1
+      at += HOP
+    }
+    for b in 0..32 { average[t * 32 + b] /= f64(frames) }
+  }
+
+  var fp: u64 = 0
+  for b in 0..32 {
+    if average[32 + b] > average[b] { fp |= 1 << u64(b * 2) }
+    if average[64 + b] > average[32 + b] { fp |= 1 << u64(b * 2 + 1) }
+  }
+  return fp
+}

@@ -1,0 +1,304 @@
+{
+  "corpus": "e241ee5a6d98",
+  "split": "test",
+  "kinds": {
+    "video": {
+      "library": 15,
+      "unseen": 15,
+      "falseRejects": 1,
+      "caught": {
+        "bright": {
+          "hit": 15,
+          "of": 15
+        },
+        "crop10": {
+          "hit": 15,
+          "of": 15
+        },
+        "letterbox": {
+          "hit": 14,
+          "of": 15
+        },
+        "mirror": {
+          "hit": 15,
+          "of": 15
+        },
+        "reencode": {
+          "hit": 15,
+          "of": 15
+        },
+        "speed": {
+          "hit": 15,
+          "of": 15
+        },
+        "trim": {
+          "hit": 14,
+          "of": 15
+        },
+        "watermark": {
+          "hit": 11,
+          "of": 15
+        }
+      },
+      "recall": 0.95,
+      "seconds": 51
+    },
+    "audio": {
+      "library": 15,
+      "unseen": 15,
+      "falseRejects": 0,
+      "caught": {
+        "mp3": {
+          "hit": 15,
+          "of": 15
+        },
+        "noise": {
+          "hit": 15,
+          "of": 15
+        },
+        "quiet": {
+          "hit": 15,
+          "of": 15
+        },
+        "speed": {
+          "hit": 15,
+          "of": 15
+        },
+        "trim": {
+          "hit": 15,
+          "of": 15
+        }
+      },
+      "recall": 1,
+      "seconds": 15
+    },
+    "image": {
+      "library": 29,
+      "unseen": 29,
+      "falseRejects": 1,
+      "caught": {
+        "border": {
+          "hit": 23,
+          "of": 29
+        },
+        "bright": {
+          "hit": 28,
+          "of": 29
+        },
+        "crop5": {
+          "hit": 29,
+          "of": 29
+        },
+        "crop15": {
+          "hit": 28,
+          "of": 29
+        },
+        "gray": {
+          "hit": 29,
+          "of": 29
+        },
+        "jpeg30": {
+          "hit": 29,
+          "of": 29
+        },
+        "mirror": {
+          "hit": 29,
+          "of": 29
+        },
+        "resize": {
+          "hit": 29,
+          "of": 29
+        },
+        "rotate3": {
+          "hit": 21,
+          "of": 29
+        },
+        "watermark": {
+          "hit": 23,
+          "of": 29
+        }
+      },
+      "recall": 0.9241379310344827,
+      "seconds": 8
+    },
+    "document": {
+      "library": 16,
+      "unseen": 15,
+      "falseRejects": 0,
+      "caught": {
+        "edit5": {
+          "hit": 16,
+          "of": 16
+        },
+        "edit15": {
+          "hit": 16,
+          "of": 16
+        },
+        "edit30": {
+          "hit": 11,
+          "of": 16
+        },
+        "excerpt": {
+          "hit": 16,
+          "of": 16
+        },
+        "padded": {
+          "hit": 16,
+          "of": 16
+        },
+        "shuffled": {
+          "hit": 16,
+          "of": 16
+        }
+      },
+      "recall": 0.9479166666666666,
+      "seconds": 1
+    }
+  },
+  "misses": [
+    {
+      "file": "video/26-watermark.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/38-letterbox.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/38-watermark.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/42-watermark.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/46-watermark.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "video/54-trim.mp4",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/54-watermark.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/62-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/62-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/74-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/74-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/74-watermark.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/78-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/78-watermark.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/82-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/82-crop15.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/82-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/82-watermark.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/86-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/86-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/86-watermark.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/90-watermark.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/94-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/94-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/98-bright.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/98-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/110-border.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "image/110-rotate3.jpg",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/6-edit30.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/10-edit30.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/22-edit30.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/54-edit30.txt",
+      "rejectedAsOther": false
+    },
+    {
+      "file": "document/58-edit30.txt",
+      "rejectedAsOther": false
+    }
+  ],
+  "falseRejects": [
+    {
+      "file": "video/7.mp4",
+      "matched": "6.mp4",
+      "method": "frame-phash"
+    },
+    {
+      "file": "image/19.png",
+      "matched": "18.png",
+      "method": "phash-cropped"
+    }
+  ]
+}

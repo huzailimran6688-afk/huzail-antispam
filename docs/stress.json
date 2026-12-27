@@ -1,0 +1,95 @@
+{
+  "machine": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz, 8 threads, Node v24.18.0",
+  "checks": [
+    {
+      "name": "registered 5000 documents, none mistaken for another",
+      "ok": true,
+      "detail": "5000/5000"
+    },
+    {
+      "name": "every edited copy is still found in the large library",
+      "ok": true,
+      "detail": "200/200"
+    },
+    {
+      "name": "removed documents stop matching",
+      "ok": true,
+      "detail": "100/100"
+    },
+    {
+      "name": "the rest still match after removing half",
+      "ok": true,
+      "detail": "100/100"
+    },
+    {
+      "name": "restart reloads the library cleanly",
+      "ok": true,
+      "detail": "2500"
+    },
+    {
+      "name": "32 hostile files all answered",
+      "ok": true,
+      "detail": "{\"200\":32}"
+    },
+    {
+      "name": "none caused an internal server error",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "no temporary files left behind",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "file names cannot write outside the data folder",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "200 simultaneous uploads all succeed",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "each distinct file is registered exactly once",
+      "ok": true,
+      "detail": "40"
+    },
+    {
+      "name": "server is still healthy",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "memory stays level over 3,000 further scans and removals",
+      "ok": true,
+      "detail": "328 MB -> 329 MB"
+    },
+    {
+      "name": "a 20-minute piece cut from a 30-minute video is rejected",
+      "ok": true,
+      "detail": "0.9967"
+    }
+  ],
+  "numbers": {
+    "documents": 5000,
+    "registerSeconds": 50,
+    "registerFirst500Ms": 5.41,
+    "registerLast500Ms": 10.01,
+    "records": 437585,
+    "memoryForLibraryMb": 175,
+    "lookupMedianMs": 8.26,
+    "lookupP99Ms": 11.93,
+    "removeMs": 0.55,
+    "restartSeconds": 2.5,
+    "concurrentUploadsSeconds": 0.8,
+    "soakScans": 3600,
+    "soakMemoryGrowthMb": 1,
+    "longVideoMinutes": 30,
+    "longVideoScanSeconds": 14,
+    "longVideoRecords": 239701,
+    "longVideoMemoryMb": 217,
+    "longVideoSignatureMb": 7.3
+  }
+}
