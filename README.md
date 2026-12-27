@@ -1,14 +1,44 @@
 # Huzail Antispam
 
-**Stop the same video, song, picture or document from being uploaded twice, even
-after someone has edited it.** It runs on your own machine. No cloud service and
-no API key.
+### Block re-uploads, even edited ones. On your own hardware.
 
-It is also built on **Huzail, a new programming language** made for this project.
+A **backend engine** that recognises a video, song, picture or document you
+already have, after it has been re-encoded, cropped, trimmed, mirrored or
+reworded. No cloud, no API key, no per-file fees, and your users' files never
+leave your server.
 
+![Node 22.13+](https://img.shields.io/badge/node-22.13%2B-1f4d3f) ![Self-hosted](https://img.shields.io/badge/self--hosted-yes-1f4d3f) ![Free with credit](https://img.shields.io/badge/licence-free%20with%20credit-1f4d3f) ![Built with Huzail](https://img.shields.io/badge/built%20with-Huzail-9d341f)
+
+Built on **Huzail, a new programming language** made for this project.
 *Made with love by Huzail Imran.*
 
-![A lightly edited document being rejected](docs/screenshots/04-scan-rejected.png)
+**If this is useful to you, please star the repository. It helps others find it.**
+
+[Quick start](#install-and-run) · [Results](#results) · [The language](#the-huzail-language) · [Add it to your app](#add-it-to-your-platform)
+
+## At a glance
+
+| | |
+|---|---|
+| Altered copies caught | **92% to 100%**, by file type ([small synthetic test](#accuracy)) |
+| Lookup among 5,000 documents | **about 9 ms** |
+| 200 uploads at once | all answered, no duplicates registered |
+| 32 broken or hostile files | 0 crashes |
+| 3,000 further scans and removals | no memory growth |
+| 30-minute video | scanned in 14 to 19 s |
+| Services to run | none: no database server, no GPU |
+
+## What you can build with it
+
+- Stop reposts on a video, music or image sharing site.
+- Catch the same assignment or listing submitted again with small changes.
+- Find near-duplicate files before paying to store or moderate them.
+
+> **About the screenshots:** they show an **example frontend** included for trying
+> the engine out. The real product is the **backend engine**, which runs on your
+> own hardware and is used from your code, over HTTP or from the command line.
+
+![Example frontend: a lightly edited document being rejected](docs/screenshots/04-scan-rejected.png)
 
 ## Results
 
@@ -60,6 +90,9 @@ this plain version is. The language is young (0.3): syntax may still change.
 - **Using an AI coding agent?** Point it at [AGENTS.md](AGENTS.md)
 
 ## Screenshots
+
+These are from the **example frontend**, not the product itself. The engine runs
+without any of it.
 
 | Library | Activity |
 |---|---|
